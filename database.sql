@@ -1,3 +1,4 @@
+-- Create Database
 CREATE DATABASE placement_management;
 USE placement_management;
 
